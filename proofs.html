@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="body-container">
+        <div id="whole">
+            <div id="nav">
+                <div>
+                    <a href="index.html">
+                        <button type="button" id="navigation-btn" >Home</button>
+                    </a>
+                    <a href="proofs.html">
+                        <button type="button" id="navigation-btn" >Proofs</button>
+                    </a>
+                    <a href="library.html">
+                        <button type="button" id="navigation-btn" >Library</button>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <img  id="banner" width="100%" src="banner-1.png" alt="banner">
+            </div>
+            <div id="welcome-container">
+                <h1 id="welcome-title">Welcome</h1>
+                <p id="welcome-description">Have you ever wondered about mathematics? Do you like to be challenged? Do you what to understand why something works. Well we have someone who can fix all those needs and more, Meet Mat the best mathematical assistant. </p>
+                <img width="300px"src="welcome-2.png" alt="image">
+                <img width="300px"src="welcome-3.png" alt="image">
+            </div>
+            <div>
+                <table id="proof-table">
+                    <tr>
+                        <td>
+                            <div class="binomial-theorem" id="proof-box" onclick="binomialTheorem()">
+                                <img id="proof-box-img" width="100%"src="binomial-theorem-img.png" alt="">
+                                <h1 id="proof-box-title">The Binomial Theorem Proof</h1>
+                                <p id="proof-box-description">This theorem relates to pascals triangle and has been used to calculate the digits of π</p>
+                            </div>
+                        </td>
+                        <td>
+                            <div id="proof-box" onclick="baselProblem()">
+                                <img id="proof-box-img"width="100%"src="basel-problem-img.png" alt="">
+                                <h1 id="proof-box-title">The Basel Problem Proof</h1>
+                                <p id="proof-box-description">This proof uses the conection between the basel problem and π created by Leonhard Euler</p>
+                            </div>
+                        </td>
+                        <td>
+                            <div id="proof-box" onclick="theoremOfArithmatic()">
+                                <img id="proof-box-img"width="100%" src="fundamental-theorem-of-arithematic-img.png" alt="">
+                                <h1 id="proof-box-title">The Theorem of Arithmatic</h1>
+                                <p id="proof-box-description">This theorem answer a very important question. Can there be two prime factorizations?</p>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div>
+                <div id="binomieal-theorem-learn">
+                    <h1 id="b-t-h">The Binomial Theorem</h1>
+                    <p id="b-t-p-1">
+                        In mathematics there many ways to get the same answer. Mathematicians use these ways to solve problems and prove conjectures. For example:
+                    </p>
+                    <img id="ab2-eq"width="400px"src="(a+b)^2.png" alt="">
+                    <img id="ab2-eq-p" width="200px"src="(a^b)^2-visual.png" alt="">
+                    <img id="ab3-eq"width="400px"src="(a+b)^3.png" alt="">
+                    <img id="ab2-eq-p" width="200px"src="(a^b)^3-visual.png" alt="">
+                    <p id="b-t-p-2">
+                        Isaac Newton found a pattern in these formulas regaarding (a+b) to the power of n. Yet first we need to first we need to look at a famous trianlge most people refer to as pascal's triangle.
+                    </p>
+                    <div id="pascals-traingle-1">
+                        <img width="300px"src="pascals-traingle.png" alt="">
+                    </div>
+                    <p id="b-t-p-2">
+                        Each row is the sum of the two items above it.
+                    </p>
+                    <div id="pascals-traingle-1">
+                        <img width="200px"src="pascals-traingle-rule.png" alt="">
+                    </div>
+                    <p id="b-t-p-2">
+                        Remember that there are zeros that are not shown.
+                    </p>
+                    <div id="pascals-traingle-1">
+                        <img height="250px"src="pascals-traingle-zero.png" alt="">
+                    </div>
+                    <p id="b-t-p-2">
+                        Since this traingle continues forever what is row 5 from right to left excluding zeros?
+                    </p>
+                    <div id="b-t-r-form">
+                        <table id="b-t-r-table">
+                            <tr>
+                                <td>
+                                    <button id="b-t-r-form-question-first-1" onclick="bTRFormQuestionFirstWrong1()" type="button">a) 1, 4, 11, 11, 4, 1</button>
+                                </td>
+                                <td>
+                                    <button id="b-t-r-form-question-first-2" onclick="bTRFormQuestionFirstRight()" type="button">b) 1, 5, 10, 10, 5, 1</button>
+                                </td>
+                                <td>
+                                    <button id="b-t-r-form-question-first-3" onclick="bTRFormQuestionFirstWrong3()" type="button">c) 1, 3, 12, 12, 3, 1</button>
+                                </td>
+                                <td>
+                                    <button id="b-t-r-form-question-first-4" onclick="bTRFormQuestionFirstWrong4()" type="button">d) 1, 6, 12, 12, 6, 1</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div id="b-t-r-after-q1">
+                        <p id="b-t-p-2">
+                            Isaac Newton notice a relation between pascals trianlge and (a+1) to the power of n. Now named as The Binomieal Theorem. He looked at the formulas for (a+1) to the power of n. 
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="500px" src="binomial-theorem-pattern.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            He found that the co-effeicients for (a+1) to the power of n is are the same rows in pascals triangle 
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img height="350px" src="pascals-traingle.png" alt="">
+                            <img height="350px" src="binomial-theorem-relation-to-pascals-triangle.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            So he developed a formula for the pascal trianlge rows and kept multiplying them by an increaseing power of a.  
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="1100px" src="binomial-theorem-formula.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            When entering 5 into the formula we get:  
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="1200px" src="binomial-theorem-test.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            We can prove this by first starting with how the formula creates pascal triangle co-effeicients. 
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="700px" src="pascal-triangle-replace-binomial-theorem.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            The reason this pattern continues is because:
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="750px" src="factorial-law-to-pascals-triangle.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            Yet what does pascals traingle have to do with the formulas Newton found in the first place. Well a nice proof need axioms.
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="500px" src="2-main-law-for-binomial-theorem.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            Then we can use a nice example because we know that (a+b) to the power of 2 follows pascals triangle
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="700px" src="binomial-theorem-example-proof.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            Then we can take the sum and find the answer
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="700px" src="third-axiom.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            This explains why the exponents are increaseing and it explains why each pascal triangl pair is made to make the co-effeicients of the binomial thereom work. The format of (a+b) to the power of 2 leads us to find Pascal's Triangle pattern and lead on to proveing that then (a+b) to the power of 3 follows the pattern and (a+b) to the power of 4 follows the pattern and so one. Let us call the row number n and the column number k and then make a chain of rules.
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="700px" src="fourth-axiom.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            Note the use of arrow instead of equal signs to not shoq equalty but to show the pascal triangle transition with that we can make a formula.
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="500px" src="specific-formula-for-binomial-theorem.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            A more generalized version would be:
+                        </p>
+                        <div id="center-img-for-b-t">
+                            <img width="500px" src="general-formula-for-binomial-theorem.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            Isaac Newton generalized it even more to calculate the mathematical constant π.
+                        </p>
+                    </div>
+                </div>
+                <div id="binomial-theorem-exit">
+                    <button type="button" id="binomial-theorem-close" onclick="leaveBinomialTheorem()">
+                        ×
+                    </button>
+                </div>
+            </div>
+            <div>
+                <div id="basel-problem-learn">
+                    <h1 id="b-p-h">The Basel Problem</h1>
+                    <p id="b-p-p-1">
+                        In 1734 Leonhard Euler made an intriguing discovery relating π to a problem posed by Pietro Mengoli in 1650. What is the sum of:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="125px" src="basel-problem-intro-question.png" alt="">
+                    </div>
+                    <p id="b-p-p-2">
+                        Leonhard Euler started by using the Taylor series, invented by Brook Taylor who made many contributions to calculus. With his series you can trainslate the Sine function to:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="100px" src="taylor-seires-for-the-base-problem.png" alt="">
+                    </div>
+                    <p id="b-p-p-2">
+                        Then Euler divided it by x.
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px" src="sinx-divided-by-x-taylor-series.png" alt="">
+                    </div>
+                    <p id="b-p-p-2">
+                        With that he made translated it to another sequence
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px" src="sinx-divided-by-x-written-differently.png" alt="">
+                    </div>
+                    <p id="b-p-p-2">
+                        To avoid redundency we can swap it for:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px" src="sinx-divided-by-x-avoiding-reduncdence.png" alt="">
+                    </div>
+                    <p id="b-p-p-2">
+                        Then we can say:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px" src="taking-out-x-sqaured-from-basel-problem.png" alt="">
+                    </div>
+                    <p id="b-p-p-2">
+                        Then we can say:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px" src="second-last-axiom-for-basel-problem.png" alt="">
+                    </div>
+                    <p id="b-p-p-2">
+                        Rearange and:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px" src="last-axiom-for-basel-problem.png" alt="">
+                    </div>
+                </div>
+                <div id="basel-problem-exit">
+                    <button type="button" id="basel-problem-close" onclick="leaveBaselProblem()">
+                        ×
+                    </button>
+                </div>
+            </div>
+            <div>
+                <div id="the-theorem-of-arithmatic-learn">
+                    <h1 id="g-h">The Fundamental Theorem Of Arithmatic</h1>
+                    <p id="g-p-1">
+                        The Fundamental Theorem Of Arithmatic lies in the heart of numbers, prime factorizarion. It says that the fundamental all numbers are a unique product of prime numbers. We can go about this by going through the smallest possibilty and expand from there. Let xy = ab. Then we can say:
+                    </p>
+                    <div id="center-img-for-g">
+                        <input id="f-t-a-q-1-1" type="text" maxlength="1" onmouseover="checkFudamentalInputBox()">
+                        <input id="f-t-a-q-1-2" type="text" maxlength="1" onmouseover="checkFudamentalInputBox()">
+                        <div>
+                            <img width="450px" src="fundamental-theorem-of-arithmatic-q-1-divider.png" alt="">
+                        </div>
+                        <input id="f-t-a-q-1-3" type="text" maxlength="1" onmouseover="checkFudamentalInputBox()" >
+                        <input id="f-t-a-q-1-4" type="text" maxlength="1" onmouseover="checkFudamentalInputBox()">
+                        <div>
+                            <button type="button" id="submit-fundamental-q-1">Submit</button>
+                        </div>
+                    </div>
+                    <div id="fundamental-arithmatic-after-q1-text">
+                        <p id="g-p-2">
+                            Great!
+                        </p>
+                        <p id="g-p-2">
+                            If x, y, a, and b are all primes then this statement can't be true. Therefore there must be different prime factorizations. This also proves that any number of digits cannot work.
+                        </p>
+                    </div>
+                    
+                </div>
+                <div id="the-theorem-of-arithmatic-exit">
+                    <button type="button" id="the-theorem-of-arithmatic-close" onclick="leaveTheoremOfArithmatic()">
+                        ×
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div id="load">
+            </div>
+            <div id="load-a">
+            </div>
+            <div id="load-b">
+            </div>
+            <div id="intro-name">
+                <h1>Mat</h1>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

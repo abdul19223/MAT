@@ -1,0 +1,1450 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Hina+Mincho&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro&display=swap');
+
+body{
+    margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+}
+
+#body-container{
+    max-width: 1920px;
+    max-height: 100%;
+    -webkit-box-shadow: 0 0 50px #555555;
+	box-shadow: 0 0 50px #555555;
+}
+
+#load{
+    width: 1920px;
+    height: 1080px;
+    animation-direction: forwards;
+    animation: loadback;
+    animation-duration: 4s;
+    position: fixed;
+    top: -100px;
+    left: 50000px;
+    background-color: #FFFFFF
+}
+
+@keyframes loadback {
+    0%{
+        background-color: #FFFFFF;
+        position: inherit;
+    }
+    98%{
+        background-color: #FFFFFF;
+        position: inherit;
+    }
+
+    100%{
+        background-color: transparent;
+        display: none;
+        position: fixed;
+        top: -100px;
+        left: 50000px;
+    }
+
+}
+
+#load-a{
+    width: 50px;
+    height: 20px;
+    background-color: transparent;
+    position: fixed;
+    top: 910px;
+    left: 945px;
+    border-radius: 25px;
+    animation-name: intro;
+    animation-duration: 4s;
+}
+
+@keyframes intro {
+    0%{
+        top: 20px;
+        left: 945px;
+        width: 50px;
+        background-color: #45b6fe;
+    }
+    14.28%{
+        top: 20px;
+        left: 20px;
+        width: 925px;
+    }
+    28.57%{
+        top: 20px;
+        left: 20px;
+        width: 20px;
+        height: 20px;
+    }
+    42.85%{
+        top: 20px;
+        left: 20px;
+        width: 20px;
+        height: 910px;
+    }
+    57.14%{
+        top: 910px;
+        left: 20px;
+        width: 20px;
+        height: 20px;
+    }
+
+    71.42%{
+        top: 910px;
+        left: 20px;
+        width: 945px;
+        height: 20px;
+    }
+
+    85.71%{
+        top: 910px;
+        left: 945px;
+        width: 50px;
+        height: 20px;
+    }
+
+    93%{
+        top: 910px;
+        left: 945px;
+        width: 50px;
+        height: 20px;
+        background-color: #45b6fe;
+    }
+
+    98%{
+        background-color: transparent;
+        top: 910px;
+        left: 945px;
+        width: 50px;
+        height: 20px;
+    }
+
+    100%{
+        top: -100px;
+        left: 94500px;
+        width: 50px;
+        height: 20px;
+    }
+
+}
+
+#load-b{
+    width: 50px;
+    height: 20px;
+    background-color: transparent;
+    position: fixed;
+    top: 910px;
+    left: 945px;
+    border-radius: 25px;
+    animation-name: introb;
+    animation-duration: 4s;
+}
+
+@keyframes introb {
+    0%{
+        top: 20px;
+        left: 945px;
+        width: 50px;
+        background-color: #45b6fe;
+    }
+    14.28%{
+        top: 20px;
+        left: 945px;
+        width: 925px;
+    }
+    28.57%{
+        top: 20px;
+        left: 1880px;
+        width: 20px;
+        height: 20px;
+    }
+    42.85%{
+        top: 20px;
+        left: 1880px;
+        width: 20px;
+        height: 910px;
+    }
+    57.14%{
+        top: 910px;
+        left: 1880px;
+        width: 20px;
+        height: 20px;
+    }
+
+    71.42%{
+        top: 910px;
+        left: 945px;
+        width: 945px;
+        height: 20px;
+    }
+
+    85.71%{
+        top: 910px;
+        left: 945px;
+        width: 50px;
+        height: 20px;
+    }
+
+   93%{
+        top: 910px;
+        left: 945px;
+        width: 50px;
+        height: 20px;
+        background-color: #45b6fe;
+    }
+
+    98%{
+        background-color: transparent;
+        top: 910px;
+        left: 945px;
+        width: 50px;
+        height: 20px;
+    }
+
+    100%{
+        top: -100px;
+        left: 945000px;
+        width: 50px;
+        height: 20px;
+    }
+
+}
+
+#intro-name{
+    font-family: 'Cinzel', serif;
+    font-size: 50px;
+    font-weight: lighter;
+    position: fixed;
+    top: -100px;
+    left: 50000px;
+    color: transparent;
+    animation-name: intro-name;
+    animation-duration: 4s;
+}
+
+@keyframes intro-name{
+    0%{
+        top: 340px;
+        left: 890px;
+        color: #45b6fe;
+    }
+
+    98%{
+        top: 340px;
+        left: 890px;
+        color: #45b6fe;
+    }
+
+    100%{
+        top: -100px;
+        left: 50000px;
+        color: transparent;
+    }
+}
+
+#whole{
+    animation-name: intro-come;
+    animation-duration: 4.5s;
+    position: inherit;
+    top: auto;
+    left: auto;
+}
+
+@keyframes intro-come {
+    0%{
+        position: fixed;
+        top: -100px;
+        left: 50000px;
+    }
+
+    98%{
+        position: fixed;
+        top: -100px;
+        left: 50000px;
+    }
+
+    100%{
+        position: inherit;
+        top: auto;
+        left: auto;
+    }
+
+}
+
+#nav{
+    background-color: #090909;
+    height: auto;
+}
+
+#navigation-btn{
+    padding: 20px 100px;
+    font-size: 25px;
+    color: #FFFFFF;
+    background-color: #090909;
+    text-align: center;
+    font-family: 'Hina Mincho', serif;
+    border-width: 0px;
+}
+
+#navigation-btn:hover{
+    background-color: #333333;
+    animation-name: nav-btn-hover;
+    animation-duration: 0.5s;
+}
+
+@keyframes nav-btn-hover {
+    0%{
+        background-color: #090909;
+    }
+    100%{
+        background-color: #333333;
+    }
+}
+
+#welcome-container{
+    padding: 150px 25%;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+#welcome-title{
+    font-family: Cinzel;
+    font-size: 55px;
+    font-weight: 100;
+}
+
+#welcome-description{
+    font-family: 'Hina Mincho', serif;
+    font-size: 30px;
+    font-weight: 100;
+}
+
+#course-container{
+    padding: 50px 25%;
+    text-align: center;
+}
+
+#course-title{
+    font-family: Cinzel;
+    font-size: 40px;
+    font-weight: 100;
+}
+
+#course-description{
+    font-family: 'Hina Mincho', serif;
+    font-size: 30px;
+    font-weight: 100;
+}
+
+#proof-d-1{
+    -webkit-box-shadow: 0 0 30px #888888;
+	box-shadow: 0 0 30px #888888;
+    position: relative;
+    top: 70px;
+    left: 460px;
+    animation-name: proof-d-1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes proof-d-1 {
+
+    0%{
+        opacity: 0%;
+        top: 70px;
+        left: 420px;
+    }
+
+    20%{
+        opacity: 0%;
+        top: 70px;
+        left: 420px;
+    }
+
+    40%{
+       opacity: 50%;
+        top: 70px;
+        left: 440px;
+    }
+
+    60%{
+        opacity: 100%;
+        left: 845px;
+        top: 10px;
+    }
+
+    80%{
+        opacity: 50%;
+        left: 1230px;
+        top: 70px;
+    }
+
+    100%{
+        opacity: 0%;
+        left: 1250px;
+        top: 70px;
+    }
+}
+
+#proof-d-2{
+    -webkit-box-shadow: 0 0 30px #888888;
+	box-shadow: 0 0 30px #888888;
+    position: relative;
+    top: 10px;
+    left: 640px;
+    animation-name: proof-d-2;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes proof-d-2 {
+
+    0%{
+        opacity: 100%;
+        left: 640px;
+        top: 10px;
+    }
+
+    20%{
+        opacity: 50%;
+        left: 1025px;
+        top: 70px;
+    }
+
+    40%{
+        opacity: 0%;
+        left: 1045px;
+        top: 70px;
+    }
+
+    
+    60%{
+        opacity: 0%;
+        top: 70px;
+        left: 235px;
+    }
+
+    80%{
+        opacity: 50%;
+        top: 70px;
+        left: 255px;
+    }
+
+    100%{
+        opacity: 100%;
+        left: 640px;
+        top: 10px;
+    }
+
+
+}
+
+#proof-d-3{
+    -webkit-box-shadow: 0 0 30px #888888;
+	box-shadow: 0 0 30px #888888;
+    position: relative;
+    top: 70px;
+    left: 820px;
+    animation-name: proof-d-3;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes proof-d-3 {
+
+    0%{
+        opacity: 50%;
+        left: 820px;
+        top: 70px;
+    }
+
+    20%{
+        opacity: 0%;
+        left: 845px;
+        top: 70px;
+    }
+
+    
+    40%{
+        opacity: 0%;
+        top: 70px;
+        left: 25px;
+    }
+
+    60%{
+        opacity: 50%;
+        top: 70px;
+        left: 45px;
+    }
+
+    80%{
+        opacity: 100%;
+        left: 435px;
+        top: 10px;
+    }
+
+    100%{
+        opacity: 100%;
+        left: 820px;
+        top: 70px;
+    }
+
+}
+
+#proof-btn-link{
+    padding: 15px 90px;
+    margin-top: 50px;
+    background-color: #45b6fe;
+    border-width: 3px;
+    border-color: #090909;
+    border-radius: 30px;
+    font-family:  'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 600;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#proof-btn-link:hover{
+    background-color: #FFFFFF;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #555555;
+	box-shadow: 0 0 10px #555555;
+}
+
+#library-container{
+    padding: 50px 25%;
+    text-align: center;
+}
+
+#library-title{
+    font-family: Cinzel;
+    font-size: 40px;
+    font-weight: 100;
+}
+
+#library-description{
+    font-family: 'Hina Mincho', serif;
+    font-size: 30px;
+    font-weight: 100;
+}
+
+#book-red{
+    position: relative;
+    top: -570px;
+    left: 885px;
+    animation-name: book-red;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes book-red {
+    0%{
+        top: -570px;
+        left: 885px;
+    }
+
+    12.5%{
+        top: -471.25px;
+        left: 1145px;
+    }
+
+    25%{
+        top: -247.5px;
+        left: 1205px;
+    }
+
+    37.5%{
+        top: 11.25px;
+        left: 1145px;
+    }
+
+    50%{
+        top: 75px;
+        left: 895px;
+    }
+
+    62.5%{
+        top: 11.25px;
+        left: 695px;
+    }
+
+    75%{
+        top: -247.5px;
+        left: 565px;
+    }
+
+    87.5%{
+        top: -438.75px;
+        left: 695px;
+    }
+
+    100%{
+        top: -570px;
+        left: 885px;
+    }
+
+}
+
+#book-blue{
+    position: relative;
+    top: -247.5px;
+    left: 1055px;
+    animation-name: book-blue;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes book-blue {
+    0%{
+        top: -247.5px;
+        left: 1055px;
+    }
+
+    12.5%{
+        top: 11.25px;
+        left: 995px;
+    }
+
+    25%{
+        top: 75px;
+        left: 745px;
+    }
+
+    37.5%{
+        top: 11.25px;
+        left: 545px;
+    }
+
+    50%{
+        top: -247.5px;
+        left: 415px;
+    }
+
+    62.5%{
+        top: -438.75px;
+        left: 545px;
+    }
+
+    75%{
+        top: -570px;
+        left: 735px;
+    }
+
+    87.5%{
+        top: -471.25px;
+        left: 995px;
+    }
+
+    100%{
+        top: -247.5px;
+        left: 1055px;
+    }
+
+}
+
+#book-yellow-red{
+    position: relative;
+    top: 75px;
+    left: 575px;
+    animation-name: book-yellow-red;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes book-yellow-red {
+
+    0%{
+        top: 75px;
+        left: 595px;
+    }
+
+    12.5%{
+        top: 11.25px;
+        left: 395px;
+    }
+
+    25%{
+        top: -247.5px;
+        left: 265px;
+    }
+
+    37.5%{
+        top: -438.75px;
+        left: 395px;
+    }
+
+    50%{
+        top: -570px;
+        left: 585px;
+    }
+
+    62.5%{
+        top: -471.25px;
+        left: 845px;
+    }
+
+    75%{
+        top: -247.5px;
+        left: 905px;
+    }
+
+    87.5%{
+        top: 11.25px;
+        left: 845px;
+    }
+
+    100%{
+        top: 75px;
+        left: 595px;
+    }
+
+}
+
+#book-green{
+    position: relative;
+    top: -247.5px;
+    left: 100px;
+    animation-name: book-green;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes book-green {
+
+    0%{
+        top: -247.5px;
+        left: 115px;
+    }
+
+    12.5%{
+        top: -438.75px;
+        left: 245px;
+    }
+
+    25%{
+        top: -570px;
+        left: 435px;
+    }
+
+    37.5%{
+        top: -471.25px;
+        left: 695px;
+    }
+
+    50%{
+        top: -247.5px;
+        left: 755px;
+    }
+
+    62.5%{
+        top: 11.25px;
+        left: 695px;
+    }
+
+    75%{
+        top: 75px;
+        left: 445px;
+    }
+
+    87.5%{
+        top: 11.25px;
+        left: 245px;
+    }
+
+    100%{
+        top: -247.5px;
+        left: 115px;
+    }
+
+
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: transparent; 
+    border-radius: 25px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 25px;
+  }
+
+  #library-btn-link{
+    padding: 15px 90px;
+    margin-top: 50px;
+    background-color: #45b6fe;
+    border-width: 3px;
+    border-color: #090909;
+    border-radius: 30px;
+    font-family:  'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 600;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#library-btn-link:hover{
+    background-color: #FFFFFF;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #555555;
+	box-shadow: 0 0 10px #555555;
+}
+
+#proof-table{
+    border-spacing: 145px;
+}
+
+#proof-box{
+    width: 350px;
+    padding: 40px;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    height: 500px;
+}
+
+#proof-box:hover{
+    -webkit-box-shadow: 0 0 10px #555555;
+	box-shadow: 0 0 10px #555555;
+}
+
+#proof-box-img{
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#proof-box-title{
+    font-family: Cinzel;
+    font-weight: 100;
+    text-align: center;
+}
+
+#proof-box-description{
+    font-family:  'Hina Mincho', serif;
+    font-weight: 100;
+    text-align: center;
+    font-size: 25px;
+}
+
+#binomieal-theorem-learn{
+    height: 600px;
+    width: 1400px;
+    padding: 100px;
+    position: fixed;
+    top: 75px;
+    left: 145000px;
+    -webkit-box-shadow: 0 0 50px #888888;
+	box-shadow: 0 0 50px #888888;
+    background-color: #FFFFFF;
+    overflow-y: scroll;
+}
+
+#b-t-h{
+    font-family: Cinzel;
+    font-weight: 100;
+    text-align: center;
+}
+
+#b-t-p-1{
+    font-size: 30px;
+    margin-top: 50px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#ab2-eq{
+    position: relative;
+    top: -100px;
+}
+
+#ab2-eq-p{
+    position: relative;
+    top: -50px;
+}
+
+#ab3-eq{
+    position: relative;
+    top: -115px;
+}
+
+#b-t-p-2{
+    font-size: 30px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#pascals-traingle-1{
+    text-align: center;
+}
+
+#b-t-r{
+    font-size: 30px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#b-t-r-table{
+    width: 100%;
+    border-spacing: 50.49px;
+}
+
+#b-t-r-submit{
+    padding: 10px 100px;
+    text-align: center;
+    background-color: #45b6fe;
+    border-width: 2px;
+    border-color: #090909;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 25px;
+    border-radius: 50px;
+    font-family: 'Hina Mincho', serif;
+
+}
+
+#b-t-r-submit:hover{
+    color: #090909;
+    background-color: #FFFFFF;
+}
+
+#b-t-r-form{
+    text-align: center;
+}
+
+#b-t-r-form-question-first-1{
+    padding: 10px 40px;
+    text-align: center;
+    background-color: #45b6fe;
+    border-width: 2px;
+    border-color: #090909;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 25px;
+    border-radius: 50px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#b-t-r-form-question-first-1:hover{
+    color: #090909;
+    background-color: #FFFFFF;
+}
+
+#b-t-r-form-question-first-2{
+    padding: 10px 40px;
+    text-align: center;
+    background-color: #45b6fe;
+    border-width: 2px;
+    border-color: #090909;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 25px;
+    border-radius: 50px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#b-t-r-form-question-first-2:hover{
+    color: #090909;
+    background-color: #FFFFFF;
+}
+
+
+#b-t-r-form-question-first-3{
+    padding: 10px 40px;
+    text-align: center;
+    background-color: #45b6fe;
+    border-width: 2px;
+    border-color: #090909;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 25px;
+    border-radius: 50px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#b-t-r-form-question-first-3:hover{
+    color: #090909;
+    background-color: #FFFFFF;
+}
+
+
+#b-t-r-form-question-first-4{
+    padding: 10px 40px;
+    text-align: center;
+    background-color: #45b6fe;
+    border-width: 2px;
+    border-color: #090909;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 25px;
+    border-radius: 50px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#b-t-r-form-question-first-4:hover{
+    color: #090909;
+    background-color: #FFFFFF;
+}
+
+#b-t-r-after-q1{
+    visibility: hidden;
+    margin: 0px;
+}
+
+#center-img-for-b-t{
+    text-align: center;
+}
+
+#binomial-theorem-close{
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 100%;
+    background-color: #F5F5F5;
+    border-width: 0px;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    position: fixed;
+    top: 125px;
+    left: 145000px;
+}
+
+#basel-problem-learn{
+    height: 600px;
+    width: 1400px;
+    padding: 100px;
+    position: fixed;
+    top: 75px;
+    left: 145000px;
+    -webkit-box-shadow: 0 0 50px #888888;
+	box-shadow: 0 0 50px #888888;
+    background-color: #FFFFFF;
+    overflow-y: scroll;
+}
+
+#b-p-h{
+    font-family: Cinzel;
+    font-weight: 100;
+    text-align: center;
+}
+
+#b-p-p-1{
+    font-size: 30px;
+    margin-top: 50px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#basel-problem-close{
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 100%;
+    background-color: #F5F5F5;
+    border-width: 0px;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    position: fixed;
+    top: 125px;
+    left: 145000px;
+}
+
+#center-img-for-b-p{
+    text-align: center;
+}
+
+#b-p-p-2{
+    font-size: 30px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#the-theorem-of-arithmatic-learn{
+    height: 600px;
+    width: 1400px;
+    padding: 100px;
+    position: fixed;
+    top: 75px;
+    left: 145000px;
+    -webkit-box-shadow: 0 0 50px #888888;
+	box-shadow: 0 0 50px #888888;
+    background-color: #FFFFFF;
+    overflow-y: scroll;
+}
+
+#g-h{
+    font-family: Cinzel;
+    font-weight: 100;
+    text-align: center;
+}
+
+#g-p-1{
+    font-size: 30px;
+    margin-top: 50px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#the-theorem-of-arithmatic-close{
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 100%;
+    background-color: #F5F5F5;
+    border-width: 0px;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    position: fixed;
+    top: 125px;
+    left: 145000px;
+}
+
+#center-img-for-g{
+    text-align: center;
+}
+
+#g-p-2{
+    font-size: 30px;
+    font-family: 'Hina Mincho', serif;
+}
+
+#f-t-a-q-1-1{
+    padding: 35px 50px;
+    width: 20px;
+    font-size: 35px;
+    border-width: 0px;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    margin-right: 75px;
+    margin-left: 75px;
+    margin-bottom: 30px;
+    color: #45b6fe;
+}
+
+#f-t-a-q-1-2{
+    padding: 35px 50px;
+    width: 20px;
+    font-size: 35px;
+    border-width: 0px;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    margin-right: 75px;
+    margin-left: 75px;
+    margin-bottom: 30px;
+    color: #45b6fe;
+}
+
+#f-t-a-q-1-3{
+    padding: 35px 50px;
+    width: 20px;
+    font-size: 35px;
+    border-width: 0px;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    margin-right: 75px;
+    margin-left: 75px;
+    margin-bottom: 30px;
+    color: #45b6fe;
+}
+
+#f-t-a-q-1-4{
+    padding: 35px 50px;
+    width: 20px;
+    font-size: 35px;
+    border-width: 0px;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    margin-right: 75px;
+    margin-left: 75px;
+    margin-bottom: 30px;
+    color: #45b6fe;
+}
+
+
+#submit-fundamental-q-1{
+    padding: 15px 90px;
+    margin-top: 50px;
+    background-color: #090909;
+    border-width: 3px;
+    border-radius: 30px;
+    font-family:  'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #090909;
+    font-weight: 600;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#submit-fundamental-q-1:hover{
+    background-color: #FFFFFF;
+    color: #090909;
+}
+
+#fundamental-arithmatic-after-q1-text{
+    visibility: hidden;
+}
+
+#trigonometry-learn{
+    height: 600px;
+    width: 1400px;
+    padding: 100px;
+    position: fixed;
+    top: 75px;
+    left: 145000px;
+    -webkit-box-shadow: 0 0 50px #888888;
+	box-shadow: 0 0 50px #888888;
+    background-color: #FFFFFF;
+    overflow-y: scroll;
+}
+
+#triginometry-close{
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 100%;
+    background-color: #F5F5F5;
+    border-width: 0px;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    position: fixed;
+    top: 125px;
+    left: 145000px;
+}
+
+#triangle-ratio-holder-one{
+    margin-top: 100px;
+    width: 300px;
+    height: 20px;
+    background-color: #45b6fe;
+    border-radius: 25px;
+    position: relative;
+    left: 550px;
+    -webkit-transform:rotate(315deg);
+    -moz-transform: rotate(315deg);
+    -ms-transform: rotate(315deg);
+    -o-transform: rotate(315deg);
+    transform: rotate(315deg);
+}
+#triangle-ratio-holder-two{
+    width: 212.13px;
+    height: 20px;
+    background-color: #45b6fe;
+    border-radius: 25px;
+    position: relative;
+    left: 590px;
+    top: 80px;
+}
+
+#triangle-ratio-changer{
+    width: 20px;
+    height: var(--radius);
+    background-color: #45b6fe;
+    border-radius: 25px;
+    position: relative;
+    left: var(--left);
+    top: var(--top);
+    margin-left: 572px;
+}
+
+#triangle-ratio-slider{
+    -webkit-appearance: none;
+    width: 218.13px;
+    height: 10px;
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    -webkit-box-shadow: 0 0 50px #222222;
+	box-shadow: 0 0 50px #222222;
+    margin-right: 125px;
+}
+
+#triangle-ratio-slider::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 20px;
+    background-color: #45b6fe;
+    border-width: 2px;
+}
+
+:root{
+    --radius: 218.13px;
+    --left: 218.13px;
+    --top: -140px;
+}
+
+#holding-trigonometry{
+    position: absolute;
+    top: 650px;
+}
+
+#trigonometry-ex-multiply{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    font-family: 'Hina Mincho', serif;
+    font-size: 40px;
+}
+
+#trigonometry-ex-func{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    font-family: 'Hina Mincho', serif;
+    font-size: 40px;
+}
+
+#trigonometry-ex-deg{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    font-family: 'Hina Mincho', serif;
+    font-size: 40px;
+}
+
+#triginometry-ex-submit{
+    padding: 15px 90px;
+    margin-top: 50px;
+    background-color: #45b6fe;
+    border-width: 3px;
+    border-radius: 30px;
+    font-family:  'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 600;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#triginometry-ex-submit:hover{
+    padding: 15px 90px;
+    margin-top: 50px;
+    background-color: #FFFFFF;
+    border-width: 3px;
+    border-radius: 30px;
+    font-family:  'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #090909;
+    font-weight: 600;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#trigonometry-next-two{
+    visibility: hidden;
+}
+
+#q-trigonometry-ex-two{
+    text-align: center;
+    font-size: 40px;
+}
+
+#logorithm-learn{
+    height: 600px;
+    width: 1400px;
+    padding: 100px;
+    position: fixed;
+    top: 75px;
+    left: 145000px;
+    -webkit-box-shadow: 0 0 50px #888888;
+	box-shadow: 0 0 50px #888888;
+    background-color: #FFFFFF;
+    overflow-y: scroll;
+}
+
+#logorithm-close{
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 100%;
+    background-color: #F5F5F5;
+    border-width: 0px;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    position: fixed;
+    top: 125px;
+    left: 145000px;
+}
+
+#log-q-1-input{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    font-family: 'Hina Mincho', serif;
+    font-size: 40px;
+    position: relative;
+    bottom: 30px;
+}
+
+#log-q-1-submit{
+    padding: 15px 90px;
+    margin-top: 50px;
+    background-color: #45b6fe;
+    border-width: 3px;
+    border-radius: 30px;
+    font-family:  'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 600;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#log-after-q-1{
+    visibility: hidden;
+}
+
+#log-q-2-submit{
+    padding: 15px 90px;
+    margin-top: 50px;
+    background-color: #45b6fe;
+    border-width: 3px;
+    border-radius: 30px;
+    font-family:  'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 600;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+}
+
+#log-q-2-input{
+    width: 100px;
+    height: 60px;
+    text-align: center;
+    font-family: 'Hina Mincho', serif;
+    font-size: 40px;
+    position: relative;
+    bottom: 65px;
+}
+
+#log-after-q-2{
+    visibility: hidden;
+}
+
+#summation-learn{
+    height: 600px;
+    width: 1400px;
+    padding: 100px;
+    position: fixed;
+    top: 75px;
+    left: 145000px;
+    -webkit-box-shadow: 0 0 50px #888888;
+	box-shadow: 0 0 50px #888888;
+    background-color: #FFFFFF;
+    overflow-y: scroll;
+}
+
+#summation-close{
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 100%;
+    background-color: #F5F5F5;
+    border-width: 0px;
+    color: #090909;
+    -webkit-box-shadow: 0 0 10px #888888;
+	box-shadow: 0 0 10px #888888;
+    position: fixed;
+    top: 125px;
+    left: 145000px;
+}

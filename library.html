@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="body-container">
+        <div id="whole">
+            <div id="nav">
+                <div>
+                    <a href="index.html">
+                        <button type="button" id="navigation-btn" >Home</button>
+                    </a>
+                    <a href="proofs.html">
+                        <button type="button" id="navigation-btn" >Proofs</button>
+                    </a>
+                    <a href="library.html">
+                        <button type="button" id="navigation-btn" >Library</button>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <img  id="banner" width="100%" src="mat-library-2.png" alt="banner">
+            </div>
+            <div id="welcome-container">
+                <h1 id="welcome-title">Welcome</h1>
+                <p id="welcome-description">This is Mat's library. He hopes you like it and find new topics.</p>
+            </div>
+            <table id="proof-table">
+                <tr>
+                    <td>
+                        <div class="binomial-theorem" id="proof-box" onclick="trigonometry()">
+                            <img id="proof-box-img" width="100%"src="trigonometry-img.png" alt="">
+                            <h1 id="proof-box-title">Triginometry</h1>
+                            <p id="proof-box-description">Triginometry dicovers the secrets of right traingles, the connections betweem angles and sides.</p>
+                        </div>
+                    </td>
+                    <td>
+                        <div id="proof-box" onclick="logorithm()">
+                            <img id="proof-box-img"width="100%"src="logorithm-img.png" alt="">
+                            <h1 id="proof-box-title">Logorithms</h1>
+                            <p id="proof-box-description">Logorithms help to solve problems regarding exponentiation. It answers the question x to the power of what equals a.</p>
+                        </div>
+                    </td>
+                    <td>
+                        <div id="proof-box" onclick="summation()">
+                            <img id="proof-box-img"width="100%" src="summation-img.png" alt="">
+                            <h1 id="proof-box-title">Summation</h1>
+                            <p id="proof-box-description">This course talks about summation and how to compact a series of sums and how summation can be used to calculate exponentiation.</p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+            <div>
+                <div id="trigonometry-learn">
+                    <h1 id="b-t-h">Triginometry</h1>
+                    <p id="b-t-p-1">
+                        To save time taking a ruler and protracter you can use triginometry. As long as you have one side of a right triangle and an angle or two sides you can find all other sides. They are constant. To get <i>congruent</i> triangles there sides need to have the same ratio.
+                    </p>
+                    <div>
+                        <div id="triangle-ratio-holder-one"></div>
+                        <div id="triangle-ratio-holder-two"></div>
+                        <div id="triangle-ratio-changer"></div>
+                    </div>
+                    <div id="holding-trigonometry">
+                        <div id="center-img-for-b-p">
+                            <input id="triangle-ratio-slider" type="range" min="1" max="218.13" value="218.13">
+                        </div>
+                        <p id="b-t-p-2">
+                            This means that with just on ratio between two different sides or a side and angle can give use the whole picture. There are 6 ways to make distinct ratios with the sides given in a trianlge and since each triangle different by size will have the same ratio we can have a contant angle for each ratio. The 3 main ratios are Sine, abreviated sin, Cosine, abreviated cos, Tangent, abreviated tan. Before understanding thae ratios we must start naming the side of the traingle witth respect to angle θ.  
+                        </p>
+                        <div id="center-img-for-b-p">
+                            <img src="trigonometry-side-names.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            The Opposite side is opposite to θ and the adjacent side is adjacent to theta. There are 3 main triginometry functions the reciprical function can be discussed later.
+                        </p>
+                        <div id="center-img-for-b-p">
+                            <img src="sin-cos-tan-meaning.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            Mathematicians calculate each 90 whole degree choices for θ by drawing the triangle and so you have an infinite library of triangles which can be calculated with the taylor series. Let us take this triangle and find the opposite angle.
+                        </p>
+                        <div id="center-img-for-b-p">
+                            <img src="trigonometry-example.png" alt="">
+                        </div>
+                        <p id="b-t-p-2">
+                            What do you think is the length of the opposite side with respect to 60° using sin for Sine, cos for Cosine and tan for Tangent.
+                        </p>
+                        <div id="q-trigonometry-ex-two">
+                            <input maxlength="2" type="text" placeholder="#" id="trigonometry-ex-multiply"> ×
+                            <input maxlength="3" type="text" placeholder="Func." id="trigonometry-ex-func">
+                            <input maxlength="2" type="text" placeholder="Deg." id="trigonometry-ex-deg">
+                        </div>
+                        <div id="center-img-for-b-p">
+                            <button type="button" id="triginometry-ex-submit" onclick="trigonometryExCheck()" >Submit</button>
+                        </div>
+                        <div id="trigonometry-next-two">
+                            <p id="b-t-p-2">
+                                Great. There are Trigonometry Identitys such as:
+                            </p>
+                            <div id="center-img-for-b-p">
+                                <img height="80px" src="trigonometry-identity-one.png" alt="">
+                            </div>
+                            <p id="b-t-p-2">
+                                This happens because:
+                            </p>
+                            <div id="center-img-for-b-p">
+                                <img height="150px" src="trigonometry-identity-one-proof.png" alt="">
+                            </div>
+                            <p id="b-t-p-2">
+                                Another Identity is:
+                            </p>
+                            <div id="center-img-for-b-p">
+                                <img height="50px" src="trigonometry-identity-two.png" alt="">
+                            </div>
+                            <p id="b-t-p-2">
+                                This happens because:
+                            </p>
+                            <div id="center-img-for-b-p">
+                                <img height="80px" src="trigonometry-identity-two-proof.png" alt="">
+                            </div>
+                            <p id="b-t-p-2">
+                                More Identities can be explained further on in the next section.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div id="triginometry-exit">
+                    <button type="button" id="triginometry-close" onclick="leaveTriginometry()">
+                        ×
+                    </button>
+                </div>
+            </div>
+            <div>
+                <div id="logorithm-learn">
+                    <h1 id="b-t-h">Logorithms</h1>
+                    <p id="b-t-p-1">
+                        The main point of logorithms are so that you can have a inverse functon of the exponents. So they can be used so:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="150px" src="logorithm-explain.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        This is usefull because instead counting the powers of 2 up to 8 we have a function for it. What do you think is:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="100px" src="log-q-1.png" alt="">
+                        <input maxlength="1" type="text" placeholder="#" id="log-q-1-input" >
+                    </div>
+                    <div id="center-img-for-b-p">
+                        <button type="button" id="log-q-1-submit" onclick="logQOne()" >Submit</button>
+                    </div>
+                    <div id="log-after-q-1">
+                        <p id="b-t-p-1">
+                            Like exponents there are similar laws.
+                        </p>
+                        <div id="center-img-for-b-p">
+                            <img height="85px" src="log-law-1.png" alt="">
+                        </div>
+                        <p id="b-t-p-1">
+                            This works because: Note the question does not need spaces in between operators.
+                        </p>
+                        <div id="center-img-for-b-p">
+                            <img height="100px" src="log-q-2.png" alt="">
+                            <input maxlength="3"  type="text" placeholder="#" id="log-q-2-input" >
+                        </div>
+                        <div id="center-img-for-b-p">
+                            <button type="button" id="log-q-2-submit" onclick="logQTwo()" >Submit</button>
+                        </div>
+                        <div id="log-after-q-2">
+                            <p id="b-t-p-1">
+                                More laws can be discussed in a later section.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div id="logorithm-exit">
+                    <button type="button" id="logorithm-close" onclick="logorithmLeave()()">
+                        ×
+                    </button>
+                </div>
+            </div>
+            <div>
+                <div id="summation-learn">
+                    <h1 id="b-t-h">Summation</h1>
+                    <p id="b-t-p-1">
+                        Summation is used so instead of righting long equations you can shorten it to a pattern. Mathematicians use the captial greek letter sigma.
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px"src="summation-explain-notation.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        x is the letter you are summing up to and n is the letter your starting at and f(q) is a function to any value q and q can equal x or n. An example is.
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px"src="summation-explain-ex.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        We can use this to calculate things such as the binomial theorem and the basel problem. The basel problem solved by Leonhard Euler is:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px"src="summation-of-the-basel-problem.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        The binomial theorem invented by Isaac Newton states.
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px"src="general-formula-for-binomial-theorem.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        You can find all these proofs on the proofs page. What do you think is a function we can do to x to get:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px"src="summation-one-to-x.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        The answer is quite simple.
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="200px"src="sum-one-to-x-formula.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        So the formula is:
+                    </p>
+                    <div id="center-img-for-b-p">
+                        <img height="120px"src="summation-one-to-x-ans-formula.png" alt="">
+                    </div>
+                    <p id="b-t-p-1">
+                        What do you think happens when instead of x its x to the power of a. We can discuss this in another section.
+                    </p>
+                </div>
+                <div id="summation-exit">
+                    <button type="button" id="summation-close" onclick="summationLeave()">
+                        ×
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div id="load">
+            </div>
+            <div id="load-a">
+            </div>
+            <div id="load-b">
+            </div>
+            <div id="intro-name">
+                <h1>Mat</h1>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
